@@ -1,7 +1,13 @@
 # APISonar
-APISonar is an advanced API endpoint scanner designed for passive or semi-passive reconnaissance and API mapping.
-
 ![APISonar](APISonar.png)
+
+APISonar is an advanced scanner for API endpoints designed for passive/semi-passive reconnaissance and API mapping.
+
+Instead of just manually inspecting directories, APISonar parses JS bundles and HTML to extract endpoints, HTTP methods, and JSON schemas directly from the code. It handles variable-concatenation out of the box and features built-in liveness probing to see what's actually active.
+
+You can also pass it a session cookie for authenticated reconnaissance. This makes it incredibly useful for mapping out internal API surfaces to hunt for authorization flaws like Broken Object Level Authorization (BOLA).
+
+It runs in two ways: an interactive console session for manual testing, or a single-shot CLI mode if you want to run a quick scan without entering the interactive console
 
 >**AUTHORIZED USE ONLY**: This tool is intended solely for authorized security testing. It does not execute exploitation attempts or destructive payloads.
 
