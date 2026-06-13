@@ -3,7 +3,7 @@
 
 APISonar is an advanced scanner for API endpoints designed for passive/semi-passive reconnaissance and API mapping.
 
-Instead of just manually inspecting directories, APISonar parses JS bundles and HTML to extract endpoints, HTTP methods, and JSON schemas directly from the code. It handles variable-concatenation out of the box and features built-in liveness probing to see what's actually active.
+Instead of just manually inspecting directories, APISonar parses JS bundles and HTML to extract endpoints, HTTP methods, and JSON schemas directly from the code. It handles variable-concatenation out of the box and features built-in liveness probing to see what's actually active. Because it analyzes the bundled code directly, it is exceptionally effective against web applications built with React, Angular, Vue.js, and Next.js.
 
 You can also pass it a session cookie for authenticated reconnaissance. This makes it incredibly useful for mapping out internal API surfaces to hunt for authorization flaws like Broken Object Level Authorization (BOLA).
 
@@ -26,6 +26,19 @@ It runs in two ways: an interactive console session for manual testing, or a sin
 - **Rich CLI Output** — Color-coded tables, progress bars, and summary panels via `rich`
 - **JSON Export** — Structured output with full scan metadata
 - **Cross-Platform** — Fully compatible with Windows, Linux, and macOS
+
+---
+
+## Comparison to Other Tools
+
+| Feature | APISonar | Burp Suite / ZAP | LinkFinder | Ffuf / Dirb |
+|---------|:---:|:---:|:---:|:---:|
+| **Static JS Endpoint Extraction** | ✅ | ❌ (Often requires manual crawling) | ✅ | ❌ |
+| **Variable De-concatenation** | ✅ | ❌ | ❌ | ❌ |
+| **JSON Schema Inference** | ✅ | ❌ | ❌ | ❌ |
+| **Automated Auth Reflection** | ✅ | ✅ (Via active scan/plugins) | ❌ | ❌ |
+| **Directory Fuzzing** | ✅ (Built-in lists) | ✅ | ❌ | ✅ (Specialized) |
+| **Active Exploitation/Intercept**| ❌ (Recon only) | ✅ | ❌ | ❌ |
 
 ---
 
