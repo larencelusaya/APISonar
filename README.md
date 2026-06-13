@@ -3,7 +3,7 @@
 
 APISonar is an advanced scanner for API endpoints designed for passive/semi-passive reconnaissance and API mapping.
 
-Instead of just manually inspecting directories, APISonar parses JS bundles and HTML to extract endpoints, HTTP methods, and JSON schemas directly from the code. It handles variable-concatenation out of the box and features built-in liveness probing to see what's actually active. Because it analyzes the bundled code directly, it is exceptionally effective against web applications built with React, Angular, Vue.js, and Next.js.
+Instead of just manually inspecting directories, APISonar parses JS bundles and HTML to extract endpoints, HTTP methods, and JSON schemas directly from the code. It handles variable-concatenation out of the box and features built-in liveness probing to see what's actually active. Because it analyzes bundled frontend code directly, APISonar is particularly effective at discovering API endpoints used by applications built with React, Angular, Vue.js, and Next.js, even when those endpoints are not easily discoverable through traditional crawling.
 
 You can also pass it a session cookie for authenticated reconnaissance. This makes it incredibly useful for mapping out internal API surfaces to hunt for authorization flaws like Broken Object Level Authorization (BOLA).
 
